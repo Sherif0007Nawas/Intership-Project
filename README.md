@@ -1,36 +1,107 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Design Agency Homepage
 
-## Getting Started
+A modern and responsive **Design Agency Homepage** built with **Next.js** as part of a Next.js Developer Internship assignment. The project demonstrates component-based architecture, responsive UI design, and clean code practices using the Next.js App Router.
 
-First, run the development server:
+## 🚀 Live Demo
+
+**Vercel:** https://intership-project-r758.vercel.app/
+
+## 📂 GitHub Repository
+
+https://github.com/Sherif0007Nawas/Intership-Project
+
+## ✨ Features
+
+* Responsive design for desktop, tablet, and mobile
+* Modern Hero section with CTA
+* Services section with reusable cards
+* Portfolio section with project showcase
+* Contact section with form
+* Component-based architecture
+* Built using Next.js App Router
+* Image optimization with Next/Image
+* Clean and maintainable code
+
+## 🛠️ Tech Stack
+
+* Next.js 13+ (App Router)
+* React
+* TypeScript
+* Tailwind CSS
+* CSS Animations
+
+## 📁 Project Structure
+
+```text
+.
+├── app/
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
+├── components/
+│   ├── Hero.tsx
+│   ├── Services.tsx
+│   ├── Portfolio.tsx
+│   └── Contact.tsx
+├── data/
+├── public/
+│   └── images/
+├── package.json
+└── README.md
+```
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/your-username/your-repository.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd your-repository
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open your browser and visit:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📋 Assignment Requirements Covered
 
-## Learn More
+* ✅ Hero Section
+* ✅ Services Section
+* ✅ Portfolio Section
+* ✅ Contact Section
+* ✅ Functional Components
+* ✅ Next.js App Router
+* ✅ Responsive Design
+* ✅ Reusable Components
+* ✅ Clean Folder Structure
 
-To learn more about Next.js, take a look at the following resources:
+## 🌟 Additional Features
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+* Tailwind CSS styling
+* Responsive layout
+* Smooth hover effects
+* Next/Image optimization
+* SEO metadata support
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📄 License
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project was created for internship evaluation purposes only.
